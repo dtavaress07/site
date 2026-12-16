@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <title>Portfólio — CT Arquitetura</title>
+    <meta
+      name="description"
+      content="Portfólio de projetos residenciais, comerciais e de interiores da CT Arquitetura."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/portfolio.css" />
+    <script src="js/navbar.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="brand" href="index.html" aria-label="CT Arquitetura">
+          <img src="images/logo.png" alt="CT Arquitetura" />
+        </a>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Sobre</a>
+          </li>
+          <li class="nav-item">
+            <a href="portfolio.html" class="nav-link active">Portfólio</a>
+          </li>
+          <li class="nav-item">
+            <a href="contatos.html" class="nav-link">Contato</a>
+          </li>
+        </ul>
+        <button class="hamburger" aria-label="Menu">
+          <span class="bar"></span><span class="bar"></span
+          ><span class="bar"></span>
+        </button>
+      </nav>
+    </header>
+
+    <input
+      type="radio"
+      name="Photos"
+      id="check1"
+      class="filter-radio"
+      checked
+    />
+    <input type="radio" name="Photos" id="check2" class="filter-radio" />
+    <input type="radio" name="Photos" id="check3" class="filter-radio" />
+    <input type="radio" name="Photos" id="check4" class="filter-radio" />
+
+    <div class="container">
+      <div class="filters-wrap">
+        <div class="filters">
+          <label for="check1">Tudo</label>
+          <label for="check2">Residencial</label>
+          <label for="check3">Comercial</label>
+          <label for="check4">Interior</label>
+        </div>
+      </div>
+
+      <div class="photo-gallery">
+        <div class="pic interior">
+          <a href="projetos/padraoimagem.html"
+            ><img loading="lazy"
+              src="images/residenciaMV/fotoaberturaa.jpg"
+              alt="Residência MV"
+            /><span class="overlay-text">Residência MV</span></a
+          >
+        </div>
+        <div class="pic residencial">
+          <a href="projetos/casajoa.html"
+            ><img loading="lazy"
+              src="images/residenciaJoá/Imagem fachada piscina.jpeg"
+              alt="Residência Joá"
+            /><span class="overlay-text">Residência Joá</span></a
+          >
+        </div>
+        <div class="pic interior">
+          <a href="projetos/casarecreio.html"
+            ><img loading="lazy"
+              src="images/residenciaTop/7 - Suite Master - Imagem 1.jpg"
+              alt="Residência Recreio"
+            /><span class="overlay-text">Residência Recreio</span></a
+          >
+        </div>
+        <div class="pic residencial">
+          <a href="projetos/casafachada.html"
+            ><img loading="lazy"
+              src="images/Fachada/0 - Fachada - Imagem 3.jpg"
+              alt="Projeto Fachada"
+            /><span class="overlay-text">Projeto Fachada</span></a
+          >
+        </div>
+        <div class="pic comercial">
+          <a href="projetos/azzurrageelybarra.html"
+            ><img loading="lazy"
+              src="images/AzurraBarra/fachada-entrada.jpg"
+              alt="Azzurra GEELY Barra da Tijuca"
+            /><span class="overlay-text">Azzurra GEELY Barra da Tijuca</span></a
+          >
+        </div>
+        
+        <div class="pic comercial">
+          <a href="projetos/azzurrageelybotafogo.html"
+            ><img loading="lazy"
+              src="images/AzzurraGeelyBotafogo/ilha-destaque-pendentes.jpg"
+              alt="Azzurra GEELY Botafogo"
+            /><span class="overlay-text">Azzurra GEELY Botafogo</span></a
+          >
+        </div>
+        <div class="pic comercial">
+          <a href="projetos/azzurradongfengbarra.html"
+            ><img loading="lazy"
+              src="images/AzzurraDongfengBarra/totem-fachada.jpg"
+              alt="Azzurra Dongfeng Barra da Tijuca"
+            /><span class="overlay-text">Azzurra Dongfeng Barra da Tijuca</span></a
+          >
+        </div>
+        <div class="pic comercial">
+          <a href="projetos/azzurrarenaultcaxias.html"
+            ><img loading="lazy"
+              src="images/AzzurraRenaultCaxias/fachada-principal.jpg"
+              alt="Azzurra Renault Caxias"
+            /><span class="overlay-text">Azzurra Renault Caxias</span></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <footer><p>© 2026 CT ARQUITETURA · TODOS OS DIREITOS RESERVADOS</p></footer>
+  </body>
+</html>

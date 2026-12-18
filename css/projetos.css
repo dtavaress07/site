@@ -575,3 +575,13 @@ a {
     );
   }
 }
+
+/* Capa vertical com letreiro no meio: sobe a foto no celular para o título não cobrir */
+@media (max-width: 600px) {
+  .project-hero.foto-sobe img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 130%;
+  }
+}

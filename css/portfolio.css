@@ -72,7 +72,8 @@
 #check1:checked ~ .container .filters label[for="check1"],
 #check2:checked ~ .container .filters label[for="check2"],
 #check3:checked ~ .container .filters label[for="check3"],
-#check4:checked ~ .container .filters label[for="check4"] {
+#check4:checked ~ .container .filters label[for="check4"],
+#check5:checked ~ .container .filters label[for="check5"] {
   background: var(--green-900);
   color: var(--cream);
   border-color: var(--green-900);
@@ -173,6 +174,9 @@
   display: none;
 }
 #check4:checked ~ .container .pic:not(.interior) {
+  display: none;
+}
+#check5:checked ~ .container .pic:not(.corporativo) {
   display: none;
 }
 

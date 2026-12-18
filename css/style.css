@@ -135,3 +135,13 @@ img {
 .hamburger.active .bar:nth-child(3) {
   transform: translateY(-8px) rotate(-45deg);
 }
+
+/* Logo completo no menu */
+.brand img.logo-nav {
+  height: 44px;
+}
+@media (max-width: 600px) {
+  .brand img.logo-nav {
+    height: 34px;
+  }
+}

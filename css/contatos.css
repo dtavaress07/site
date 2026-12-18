@@ -489,3 +489,13 @@ footer {
     font-size: 1.6rem;
   }
 }
+
+/* Logo completo no menu */
+.brand img.logo-nav {
+  height: 44px;
+}
+@media (max-width: 600px) {
+  .brand img.logo-nav {
+    height: 34px;
+  }
+}

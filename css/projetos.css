@@ -562,3 +562,16 @@ a {
     height: 34px;
   }
 }
+
+/* Capa com fundo iluminado: escurece mais no celular para o texto ficar legível */
+@media (max-width: 768px) {
+  .project-hero.foto-clara::before {
+    background: linear-gradient(
+      180deg,
+      rgba(27, 46, 35, 0.45) 0%,
+      rgba(27, 46, 35, 0.2) 22%,
+      rgba(27, 46, 35, 0.78) 45%,
+      rgba(27, 46, 35, 0.9) 100%
+    );
+  }
+}

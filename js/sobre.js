@@ -42,6 +42,7 @@ const heroImages = [
   "images/Marimbás - Lounge do Clube.jpg",
   "images/Imagem fachada piscina 2.jpeg",
   "images/residenciaTop/7 - Suite Master - Imagem 1.jpg",
+  "images/azzurra-geely-fachada-noite.webp",
 ];
 function getRandomHeroImage() {
   const lastImage = sessionStorage.getItem("lastHeroImage");
